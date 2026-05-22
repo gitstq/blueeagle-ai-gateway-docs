@@ -1,0 +1,9 @@
+# 蓝鹰AI网关 Python 依赖
+# BlueEagle AI Gateway Python Dependencies
+
+# 核心 SDK
+openai>=1.0.0
+
+# 可选依赖
+requests>=2.31.0
+python-dotenv>=1.0.0

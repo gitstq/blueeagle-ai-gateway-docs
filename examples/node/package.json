@@ -1,0 +1,33 @@
+{
+  "name": "blueeagle-ai-gateway-examples",
+  "version": "1.0.0",
+  "description": "BlueEagle AI Gateway Node.js SDK Examples - 全球顶尖大模型统一API网关",
+  "main": "blueeagle_example.js",
+  "type": "module",
+  "scripts": {
+    "test": "node blueeagle_example.js",
+    "basic": "node blueeagle_example.js basicChat",
+    "streaming": "node blueeagle_example.js streamingChat",
+    "claude": "node blueeagle_example.js claudeChat",
+    "gemini": "node blueeagle_example.js geminiChat"
+  },
+  "keywords": [
+    "openai",
+    "claude",
+    "gemini",
+    "ai",
+    "api",
+    "gateway",
+    "blueeagle",
+    "gpt-4",
+    "llm"
+  ],
+  "author": "BlueEagle AI",
+  "license": "MIT",
+  "dependencies": {
+    "openai": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
